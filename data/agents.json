@@ -1,0 +1,37 @@
+[
+  {
+    "id": "agent1",
+    "name_ru": "Общество с ограниченной ответственностью «МЕЖДУНАРОДНЫЙ ФИНАНСОВЫЙ КОНСАЛТИНГ» (ООО «МФК»)",
+    "name_en": "INTERNATIONAL FINANCIAL CONSULTING Limited Liability Company",
+    "director_ru": "",
+    "director_en": "",
+    "director_genitive_ru": "",
+    "address_ru": "Россия, 620078, Свердловская область, г Екатеринбург, Вишневая ул., стр. 35, помещение 308",
+    "address_en": "Russia, 620078, Sverdlovsk region, Yekaterinburg, Vishneva str., 35, room 308",
+    "bank_ru": "Банк: УРАЛЬСКИЙ БАНК ПАО СБЕРБАНК г. Екатеринбург",
+    "bank_en": "Beneficiary's Bank: Ural Bank of Sberbank PJSC, Yekaterinburg",
+    "bank_address_ru": "г. Екатеринбург, ул. Вишневая, 35",
+    "bank_address_en": "Yekaterinburg, Vishneva str., 35",
+    "swift": "SABRRUMM",
+    "account": "40702810016000038092",
+    "corr_account": "30101810500000000674",
+    "bik": "046577674"
+  },
+  {
+    "id": "agent2",
+    "name_ru": "CHENGDU TALENT TECHNOLOGY CO., LTD",
+    "name_en": "CHENGDU TALENT TECHNOLOGY CO., LTD",
+    "director_ru": "Deng Yue Hui (邓跃辉)",
+    "director_en": "Deng Yue Hui (邓跃辉)",
+    "address_ru": "NO28, Aegean Famers'Market, JiaoLong Industrial park, Shuangliu District, Chengdu, Sichuan",
+    "address_en": "NO28, Aegean Famers'Market, JiaoLong Industrial park, Shuangliu District, Chengdu, Sichuan",
+    "bank_ru": "HARBIN BANK CHENGDU BRANCH",
+    "bank_en": "HARBIN BANK CHENGDU BRANCH",
+    "bank_address_ru": "NO.199 MIDDLE TIANFU AVENUE, GAOXIN DISTRICT, PALM SPRING INTERNATIONAL CENTER, CHENGDU, SICHUAN PROVINCE, P.R. CHINA",
+    "bank_address_en": "NO.199 MIDDLE TIANFU AVENUE, GAOXIN DISTRICT, PALM SPRING INTERNATIONAL CENTER, CHENGDU, SICHUAN PROVINCE, P.R. CHINA",
+    "swift": "HCCBCNBHCDB",
+    "account": "18010000001920926",
+    "corr_account": "",
+    "bik": ""
+  }
+]
